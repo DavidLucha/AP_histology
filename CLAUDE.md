@@ -5,4 +5,4 @@ Keep it under ~8 KB and edit its sections directly when a change affects them.
 
 - Fork changes live on `clean_tiffs`; the default branch follows upstream. Keep changes additive so upstream merges stay easy.
 - The wider workflow (CZI export, sync, unit localisation) is in `DavidLucha/NP-Analysis`, `probe_recon/BRIEF.md`.
-- Test only on `~/Data/probe_recon`; never read or run anything on `~/Data/claude_safe`.
+- Test only on `~/Data/test_data`; never read or run anything on `~/Data/priv_data`.

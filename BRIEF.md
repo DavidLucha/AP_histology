@@ -25,7 +25,7 @@ NP-Analysis. `master` follows upstream; all changes are on `clean_tiffs`.
 
 Input: one OME-TIFF per section from NP-Analysis's `czi_to_aphist.py`
 (`<mouse>_<NNN>_<czi>_<A1..B3>.ome.tif`, exactly one page per channel, 2.5 um/px) in
-`~/Data/probe_recon/<mouse>/histology/ap_histology_tiffs/`. Output: `AP_histology_processing.mat`.
+`~/Data/test_data/<mouse>/histology/ap_histology_tiffs/`. Output: `AP_histology_processing.mat`.
 
 ## Current state (14 Dec 2026)
 
